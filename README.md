@@ -366,3 +366,44 @@ GitHub: [YOUR_GITHUB_PROFILE](https://github.com/YOUR_USERNAME)
 ## 📄 License
 
 This project is developed as part of a practical MERN stack software development assessment.
+
+
+
+## AI-Assisted Development – Code0
+
+During the development and review of JobTrack, I used the Code0 VS Code extension by Frigga Cloud Labs as an AI-assisted development tool.
+
+Code0 helped me understand the existing project architecture, trace application workflows, review backend APIs, investigate integration issues, and prepare testing plans.
+
+### Development Activities
+
+**1. Project Architecture Analysis**
+- Used Code0 to analyze the MERN project structure.
+- Reviewed frontend components, backend modules, API routes, and database integration.
+- Independently verified the identified files and data flow.
+
+**2. Feature Mapping**
+- Used Code0 to trace the complete job application creation workflow.
+- Examined communication between React, Axios, Express, Mongoose, and MongoDB.
+- Independently verified the workflow by creating a test application.
+
+**3. Backend API Review**
+- Used Code0 to review REST API implementations and error handling.
+- Examined CRUD operations, validation, and HTTP responses.
+- Independently tested API endpoints using [Postman/Thunder Client].
+
+**4. Frontend and Backend Integration Review**
+- Used Code0 to investigate API configuration, request handling, and error management.
+- Reviewed potential integration and deployment issues.
+- Independently verified the application through browser testing.
+
+**5. Testing Plan Preparation**
+- Used Code0 to prepare test cases covering major application workflows.
+- Executed the test cases independently and recorded the actual results.
+- Verified database persistence and frontend functionality.
+
+### Outcome
+
+Code0 served as an AI-assisted development companion throughout the project review process. It helped improve my understanding of the codebase, identify potential issues, and structure testing activities.
+
+All suggested changes and findings were reviewed and independently verified before being accepted.
